@@ -11,5 +11,8 @@ dependencies = [
     "langchain>=1.2.15",
     "langchain-google-genai>=4.2.1",
     "langchain-ollama>=1.1.0",
+    "langchain-openai>=1.1.13",
+    "langchain-tavily>=0.2.17",
     "python-dotenv>=1.2.2",
+    "tavily-python>=0.7.23",
 ]
